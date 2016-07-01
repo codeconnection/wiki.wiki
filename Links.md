@@ -12,5 +12,9 @@ Artikel auf Wire:
 Artikel auf t3n:
 [Selbstversuch mit Codecademy: Wie es mir erging, nachdem ich einen Programmier-Kurs begann](http://t3n.de/news/erstes-mal-programmieren-lernen-673917/)
 
+## Kiron
+[Kiron - Open Higher Education](https://kiron.ngo/)
+
+
 ## andere Linklisten
 [Resources for IT-interested refugees in the Cologne area](https://github.com/colognerb/refugees/wiki)
