@@ -18,3 +18,5 @@ Artikel auf t3n:
 
 ## andere Linklisten
 [Resources for IT-interested refugees in the Cologne area](https://github.com/colognerb/refugees/wiki)
+
+[CodeWeek Lernmaterial](http://award.codeweek.de/lernmaterial/)
